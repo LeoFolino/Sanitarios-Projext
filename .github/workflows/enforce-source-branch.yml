@@ -1,0 +1,23 @@
+name: Enforce source branch
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+jobs:
+  check-source:
+    name: Only development can merge into master
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate source branch
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          if [ "$HEAD_REF" != "development" ]; then
+            echo "Only PRs from 'development' are allowed into 'master' (got '$HEAD_REF')."
+            exit 1
+          fi
+      - run: echo "ok"
