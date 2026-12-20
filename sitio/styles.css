@@ -243,3 +243,83 @@ body{font-family:var(--b)}
 .about-img{object-position:50% 60%}
 
 .brand--static{cursor:default}.brand--static:hover{transform:none;box-shadow:none;border-color:var(--line)}
+
+/* ===== Modo oscuro ===== */
+.theme-toggle{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
+.theme-toggle:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.theme-toggle:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.theme-toggle .ico-sun{display:none}
+:root[data-theme="dark"] .theme-toggle .ico-moon{display:none}
+:root[data-theme="dark"] .theme-toggle .ico-sun{display:block}
+@media(max-width:960px){.theme-toggle{margin-left:auto}.burger{margin-left:0}}
+
+body,.section--grey,.card-info,details,.cat,.prod,.chip,.filters input,.filters select,.icon{transition:background-color .25s,color .25s,border-color .25s}
+
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf1;--grey:#141922;--line:#2a3140}
+:root[data-theme="dark"] body{background:#0e1218;color:#e6eaf1}
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .footer{background:#090c11}
+:root[data-theme="dark"] .header{background:#1b4068;box-shadow:0 2px 12px rgba(0,0,0,.5)}
+:root[data-theme="dark"] .hero{background:linear-gradient(180deg,#0a5a98 0%,#16304f 100%)}
+:root[data-theme="dark"] .quote{background:#1b4068}
+:root[data-theme="dark"] .section--grey{background:var(--grey)}
+
+/* Títulos y textos azules -> azul claro legible */
+:root[data-theme="dark"] .title,
+:root[data-theme="dark"] .cat__row,
+:root[data-theme="dark"] .prod__price,
+:root[data-theme="dark"] summary,
+:root[data-theme="dark"] .card-info h3,
+:root[data-theme="dark"] .hours strong,
+:root[data-theme="dark"] .card-info li a{color:#7cc0f5}
+:root[data-theme="dark"] .kicker,
+:root[data-theme="dark"] .prod__cat,
+:root[data-theme="dark"] .empty a{color:#58b0f2}
+
+/* Textos grises */
+:root[data-theme="dark"] .lead,
+:root[data-theme="dark"] .note,
+:root[data-theme="dark"] .count,
+:root[data-theme="dark"] .hours,
+:root[data-theme="dark"] .empty,
+:root[data-theme="dark"] details p,
+:root[data-theme="dark"] .prod__price--ask{color:#a8b2c4}
+
+/* Tarjetas y controles */
+:root[data-theme="dark"] .card-info,
+:root[data-theme="dark"] details,
+:root[data-theme="dark"] .cat,
+:root[data-theme="dark"] .prod,
+:root[data-theme="dark"] .chip,
+:root[data-theme="dark"] .icon,
+:root[data-theme="dark"] .filters input,
+:root[data-theme="dark"] .filters select{background:#1a202b;border-color:var(--line);color:#e6eaf1}
+:root[data-theme="dark"] .card-info{box-shadow:0 6px 20px rgba(0,0,0,.35)}
+:root[data-theme="dark"] .chip.on{background:var(--blue-b);border-color:var(--blue-b);color:#fff}
+:root[data-theme="dark"] .icon:hover{background:#223049}
+:root[data-theme="dark"] .filters input::placeholder{color:#7f8aa0}
+:root[data-theme="dark"] .cat:hover,
+:root[data-theme="dark"] .prod:hover{box-shadow:0 10px 24px rgba(0,0,0,.5)}
+
+/* Botones y píldoras con texto oscuro sobre amarillo */
+:root[data-theme="dark"] .arrow,
+:root[data-theme="dark"] .pill--y,
+:root[data-theme="dark"] .clear{color:#1d2433}
+:root[data-theme="dark"] .pill{background:#1b4068}
+:root[data-theme="dark"] .pill--y{background:var(--yellow)}
+:root[data-theme="dark"] .btn--blue{background:var(--blue-b)}
+:root[data-theme="dark"] .btn--blue:hover{background:#0a8be0}
+
+/* Los logos y fotos de producto tienen fondo blanco: se mantienen claros */
+:root[data-theme="dark"] .brand,
+:root[data-theme="dark"] .prod__img{background:#fff}
+:root[data-theme="dark"] .brand{border-color:transparent}
+
+/* Imágenes y mapa */
+:root[data-theme="dark"] img:not(.hero-photo){filter:brightness(.94)}
+:root[data-theme="dark"] .map iframe{filter:invert(.92) hue-rotate(180deg) contrast(.9)}
+:root[data-theme="dark"] .map{border-color:var(--line)}
+:root[data-theme="dark"] .about-img{box-shadow:0 8px 24px rgba(0,0,0,.5)}
+
+/* Texto sobre fondo amarillo: siempre oscuro, también en modo oscuro */
+.cta p,.cta h2{color:#1d2433}
