@@ -40,3 +40,6 @@ GitHub Actions publica `sitio/` en GitHub Pages en cada push a `master`.
 
 ## Versionado y releases
 La versión se define en el archivo `VERSION` (formato `X.Y.Z`, sin `v`). Al mergear a `master` un cambio de ese archivo, el workflow `release.yml` crea el tag `vX.Y.Z` y la Release en GitHub con notas automáticas. Si la release ya existe, no hace nada.
+
+## Modo oscuro
+Botón de tema en el header (`#themeToggle`). Por defecto sigue la preferencia del sistema (`prefers-color-scheme`); la elección del usuario se guarda en `localStorage` (clave `theme`). Un script mínimo en el `<head>` aplica el tema antes del primer render para evitar parpadeos. Los estilos oscuros están al final de `styles.css`, bajo `:root[data-theme="dark"]`.
