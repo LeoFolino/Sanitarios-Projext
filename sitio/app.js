@@ -194,6 +194,22 @@ render();
 /* ===== Enlaces de WhatsApp / tienda ===== */
 document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
 
+/* ===== Modo oscuro ===== */
+const themeBtn = $('#themeToggle');
+const isDark = () => document.documentElement.getAttribute('data-theme') === 'dark';
+function syncThemeBtn(){
+  const d = isDark();
+  themeBtn.setAttribute('aria-label', d ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+  themeBtn.title = d ? 'Modo claro' : 'Modo oscuro';
+}
+themeBtn.onclick = () => {
+  const next = isDark() ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  try{ localStorage.setItem('theme', next); }catch(e){}
+  syncThemeBtn();
+};
+syncThemeBtn();
+
 /* ===== Menú móvil ===== */
 $('#burger').onclick = () => $('#nav').classList.toggle('open');
 document.querySelectorAll('#nav a').forEach(a => a.onclick = () => $('#nav').classList.remove('open'));
