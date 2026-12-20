@@ -37,3 +37,6 @@ Los recursos llevan `?v=N` (`styles.css`, `app.js` e imágenes de categoría). S
 
 ## Deploy
 GitHub Actions publica `sitio/` en GitHub Pages en cada push a `master`.
+
+## Versionado y releases
+La versión se define en el archivo `VERSION` (formato `X.Y.Z`, sin `v`). Al mergear a `master` un cambio de ese archivo, el workflow `release.yml` crea el tag `vX.Y.Z` y la Release en GitHub con notas automáticas. Si la release ya existe, no hace nada.
