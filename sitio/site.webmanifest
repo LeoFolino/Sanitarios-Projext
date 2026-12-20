@@ -1,0 +1,13 @@
+{
+  "name": "Sanitarios Casa Franco",
+  "short_name": "SCF",
+  "description": "Sanitarios, griferías, cañerías, tanques de agua y bombas en Gregorio de Laferrere.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#255585",
+  "theme_color": "#255585",
+  "icons": [
+    { "src": "img/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
