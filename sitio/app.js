@@ -22,7 +22,7 @@ const CAT_LABEL = {'Grifería':'Griferías'};
 
 const BRANDS = [
   {n:'Sigas', img:'img/marcas/sigas.jpg',      sub:'THERMOFUSIÓN', c:'#e8a000', bg:'#111'},
-  {n:'Acqua System', img:'img/marcas/acquasystem.jpg',sub:'DISTRIBUIDOR OFICIAL', c:'#1c5ea8'},
+  {n:'Acqua System', img:'img/marcas/acquasystem.jpg?v=2',sub:'THERMOFUSIÓN', c:'#1c5ea8'},
   {n:'Awaduct', img:'img/marcas/awaduct.jpg',    sub:'PERFECTO. ETERNO.', c:'#d4451f', bg:'#111', fg:'#f5c518'},
   {n:'FV', img:'img/marcas/fv.jpg',         sub:'ARTE Y TECNOLOGÍA', c:'#0b6fc2'},
   {n:'Rowa', img:'img/marcas/rowa.jpg',       sub:'Totalmente Silenciosas', c:'#c4161c'},
