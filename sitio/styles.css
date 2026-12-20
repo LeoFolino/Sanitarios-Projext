@@ -316,7 +316,8 @@ body,.section--grey,.card-info,details,.cat,.prod,.chip,.filters input,.filters 
 :root[data-theme="dark"] .brand{border-color:transparent}
 
 /* Imágenes y mapa */
-:root[data-theme="dark"] img:not(.hero-photo){filter:brightness(.94)}
+:root[data-theme="dark"] .about-img,
+:root[data-theme="dark"] .cat__img img{filter:brightness(.94)}
 :root[data-theme="dark"] .map iframe{filter:invert(.92) hue-rotate(180deg) contrast(.9)}
 :root[data-theme="dark"] .map{border-color:var(--line)}
 :root[data-theme="dark"] .about-img{box-shadow:0 8px 24px rgba(0,0,0,.5)}
