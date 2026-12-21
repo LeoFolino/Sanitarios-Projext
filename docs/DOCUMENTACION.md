@@ -43,3 +43,13 @@ La versión se define en el archivo `VERSION` (formato `X.Y.Z`, sin `v`). Al mer
 
 ## Modo oscuro
 Botón de tema en el header (`#themeToggle`). Por defecto sigue la preferencia del sistema (`prefers-color-scheme`); la elección del usuario se guarda en `localStorage` (clave `theme`). Un script mínimo en el `<head>` aplica el tema antes del primer render para evitar parpadeos. Los estilos oscuros están al final de `styles.css`, bajo `:root[data-theme="dark"]`.
+
+## Decoración navideña
+
+Archivos: `sitio/navidad.css` y `sitio/navidad.js` (enlazados al final de `index.html`).
+
+- Se activa sola del **1 de diciembre al 6 de enero**, según la fecha del visitante.
+- Para probarla fuera de fecha: agregar `?navidad=1` a la URL. Con `?navidad=0` se fuerza apagada.
+- Incluye: gorro navideño sobre el logo (y sobre el botón de WhatsApp), guirnalda de luces bajo la barra, nieve, banda "¡Feliz Navidad!" con adornos colgantes, moño sobre la foto de "Quiénes somos" y saludo en el pie.
+- Respeta "reducir movimiento" del sistema (sin nieve ni animaciones) y funciona en modo claro y oscuro.
+- Para quitarla del todo: borrar los dos archivos y sus dos líneas en `index.html`.
