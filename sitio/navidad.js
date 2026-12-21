@@ -30,19 +30,19 @@
   if (marcas) {
     var s = document.createElement('section');
     s.className = 'xmas-greet';
-    s.setAttribute('aria-label', 'Feliz Navidad');
+    s.setAttribute('aria-label', 'Felices Fiestas');
     s.innerHTML =
       '<span class="xmas-ball xmas-ball--r" style="left:5%" aria-hidden="true"><i></i></span>' +
-      '<span class="xmas-ball xmas-ball--y" style="left:12%;animation-delay:-1.2s;top:6px" aria-hidden="true"><i></i></span>' +
+      '<span class="xmas-ball xmas-ball--y" style="left:12%;animation-delay:-1.2s" aria-hidden="true"><i></i></span>' +
       '<span class="xmas-ball xmas-ball--b" style="left:19%;animation-delay:-2.3s" aria-hidden="true"><i></i></span>' +
       '<span class="xmas-ball xmas-ball--b" style="right:19%;animation-delay:-.6s" aria-hidden="true"><i></i></span>' +
-      '<span class="xmas-ball xmas-ball--y" style="right:12%;animation-delay:-1.8s;top:6px" aria-hidden="true"><i></i></span>' +
+      '<span class="xmas-ball xmas-ball--y" style="right:12%;animation-delay:-1.8s" aria-hidden="true"><i></i></span>' +
       '<span class="xmas-ball xmas-ball--r" style="right:5%;animation-delay:-2.8s" aria-hidden="true"><i></i></span>' +
       '<div class="container">' +
       '<p class="xmas-greet__kicker">Sanitarios Casa Franco te desea</p>' +
-      '<h2>¡FELIZ <span>NAVIDAD</span>!</h2>' +
-      '<p class="xmas-greet__sub">Gracias por confiar en nosotros durante todo el año. Que estas fiestas las pases en familia y que ' + anio + ' llegue con muchos proyectos para construir.</p>' +
-      '<div class="xmas-greet__stars" aria-hidden="true">✦ ✦ ✦</div>' +
+      '<h2>¡FELICES <span>FIESTAS</span>!</h2>' +
+      '<p class="xmas-greet__sub">Gracias por confiar en nosotros durante todo el año. Que pases una linda Navidad en familia y que ' + anio + ' llegue con muchos proyectos para construir.</p>' +
+      '<div class="xmas-greet__stars" aria-hidden="true">✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦</div>' +
       '<p class="xmas-greet__sign">Familia SCF</p>' +
       '</div>';
     marcas.parentNode.insertBefore(s, marcas);
