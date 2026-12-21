@@ -44,12 +44,23 @@ La versión se define en el archivo `VERSION` (formato `X.Y.Z`, sin `v`). Al mer
 ## Modo oscuro
 Botón de tema en el header (`#themeToggle`). Por defecto sigue la preferencia del sistema (`prefers-color-scheme`); la elección del usuario se guarda en `localStorage` (clave `theme`). Un script mínimo en el `<head>` aplica el tema antes del primer render para evitar parpadeos. Los estilos oscuros están al final de `styles.css`, bajo `:root[data-theme="dark"]`.
 
-## Decoración navideña
+## Decoración navideña (versión 1.0.4)
+
+> **La versión 1.0.4 es la versión navideña del sitio.** La versión "normal" (sin decoración) es la **1.0.3**, que sigue disponible como tag `v1.0.3`. A futuro se puede volver a ella o alternar entre ambas como se explica abajo.
 
 Archivos: `sitio/navidad.css` y `sitio/navidad.js` (enlazados al final de `index.html`).
 
-- Se activa sola del **1 de diciembre al 6 de enero**, según la fecha del visitante.
+- Se activa sola del **1 de diciembre al 6 de enero**, según la fecha del visitante. Fuera de ese período el sitio se ve igual que la 1.0.3.
 - Para probarla fuera de fecha: agregar `?navidad=1` a la URL. Con `?navidad=0` se fuerza apagada.
-- Incluye: gorro navideño sobre el logo (y sobre el botón de WhatsApp), guirnalda de luces bajo la barra, nieve, banda "¡Feliz Navidad!" con adornos colgantes, moño sobre la foto de "Quiénes somos" y saludo en el pie.
+- Incluye: gorro navideño sobre el logo (encabezado y pie) y sobre el botón de WhatsApp, guirnalda de luces bajo la barra, nieve, banda "¡Felices Fiestas!" con adornos colgantes, moño sobre la foto de "Quiénes somos" y saludo en el pie.
 - Respeta "reducir movimiento" del sistema (sin nieve ni animaciones) y funciona en modo claro y oscuro.
-- Para quitarla del todo: borrar los dos archivos y sus dos líneas en `index.html`.
+
+### Cómo alternar entre la versión normal y la navideña
+
+| Quiero... | Qué hacer |
+|---|---|
+| Que el sitio vuelva a verse normal sin tocar código | Nada: la decoración se apaga sola después del 6 de enero. |
+| Ver la versión normal antes de esa fecha | Abrir el sitio con `?navidad=0`. |
+| Dejar la decoración fuera de la rama principal | Borrar `sitio/navidad.css`, `sitio/navidad.js` y sus dos líneas en `index.html`, y publicar una nueva versión (por ejemplo 1.0.5). |
+| Recuperar la versión normal exacta | Tomar el código del tag `v1.0.3` (`git checkout v1.0.3`) o crear una rama desde ese tag. |
+| Usar la decoración el año próximo | No hace falta nada: se vuelve a activar sola el 1 de diciembre. Si se quiere cambiar el año del mensaje, se calcula solo. |
